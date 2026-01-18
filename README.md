@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 
-### 🔭 I’m currently working on developing & maintaining backend servers of web3 projects.
+### 🔭 I’m currently working on developing & maintaining backend servers of web2 & web3 projects.
 ### 👯 I’m looking to collaborate on E-commerce, Health, Fashion and more appealing projects in the future.
 
 ### 💬 I am using: 
