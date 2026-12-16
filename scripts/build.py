@@ -59,24 +59,18 @@ PREVIOUS = [
 ]
 
 PROJECTS = [
-    dict(slug="claude-setup", name="claude-setup", url="https://github.com/Bakhtiyor7/claude-setup",
-         desc="My Claude Code setup includes agents, hooks, skills, commands and a project template.",
-         tags=["Claude Code", "Shell"], glow="#ffb38a"),
-    dict(slug="loadline", name="loadline", url="https://github.com/Bakhtiyor7/loadline",
-         desc="Simulates traffic spikes on a cloud architecture to find bottlenecks and compare the cost of fixes.",
-         tags=["React", "TypeScript", "Supabase"], glow="#7cc4ff"),
-    dict(slug="redline-dispatch", name="redline-dispatch", url="https://github.com/Bakhtiyor7/redline-dispatch",
-         desc="A live dispatch board for a fictional emergency medical service, built at Supabase Builder Day Seoul.",
-         tags=["React", "TypeScript", "Supabase"], glow="#ff7a85"),
-    dict(slug="devgarden", name="DevGarden", url="https://devgarden.dev/",
+    dict(slug="motion-o", name="MOTION-O", org="Triup", url="https://www.triupcorp.com/",
+         desc="Website CMS and CRM for clinics. I built its shared messaging inbox, AI translation and RAG reply drafts.",
+         tags=["Next.js", "NestJS", "RAG"], glow="#2cc7b6"),
+    dict(slug="tamsa", name="TAMSA", org="Seoul Labs", url="https://xp.tamsa.io",
+         desc="Blockchain explorer for transactions and token transfers. I built and ran its backend on AWS.",
+         tags=["NestJS", "MySQL", "AWS"], glow="#3aa0d8"),
+    dict(slug="devgarden", name="DevGarden", org="Personal", url="https://devgarden.dev/",
          desc="A blog platform where developers publish what they're learning.",
          tags=["Next.js", "NestJS", "GraphQL", "PostgreSQL"], glow="#6cc04a"),
-    dict(slug="matchum", name="Matchum", url="https://matchum.site/",
+    dict(slug="matchum", name="Matchum", org="Personal", url="https://matchum.site/",
          desc="An AI writing tool that translates and edits work messages between English and Korean.",
          tags=["LLM", "Translation"], glow="#a78bfa"),
-    dict(slug="whoisworking", name="whoisworking", url="https://github.com/Bakhtiyor7/whoisworking",
-         desc="Shows in the MacBook notch which coding-agent sessions are working, waiting for you, or done.",
-         tags=["macOS", "Agent tooling"], glow="#5ee0c2"),
 ]
 
 # ------------------------------------------------------------------ theme
@@ -234,7 +228,8 @@ def project(p, theme):
     w, h = 412, 204
     body = [
         frame(w, h, c, [(406, -32, 164, p["glow"])], "p"),
-        text(26, 45, p["name"], 23, c["text"], 650),
+        f'<text x="26" y="45" font-family="{SANS}"><tspan font-size="23" font-weight="650" fill="{c["text"]}">{esc(p["name"])}</tspan>'
+        f'<tspan dx="10" font-size="15" font-weight="500" fill="{c["sec"]}">{esc(p["org"])}</tspan></text>',
         f'<path d="M372 43l13-13m-12 0h12v12" stroke="{c["text"]}" stroke-width="2" fill="none" '
         'stroke-linecap="round" stroke-linejoin="round"/>',
     ]
@@ -242,7 +237,7 @@ def project(p, theme):
         body.append(text(26, 82 + i * 24, line, 17, c["body"]))
     body.append(rule(26, 386, 154, c))
     body.append(text(26, 182, " · ".join(p["tags"]), 15, c["body"], 500))
-    return svg(w, h, "\n".join(body), f'{p["name"]}: {p["desc"]} {", ".join(p["tags"])}')
+    return svg(w, h, "\n".join(body), f'{p["name"]} ({p["org"]}): {p["desc"]} {", ".join(p["tags"])}')
 
 
 def contact(theme):

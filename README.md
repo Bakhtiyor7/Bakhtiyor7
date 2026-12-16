@@ -7,18 +7,13 @@
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/experience-light.svg"><img alt="Experience at Triup, Seoul Labs and NportVerse" src="assets/experience-light.svg"></picture></p>
 
 <p>
-  <a href="https://github.com/Bakhtiyor7/claude-setup"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-claude-setup-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-claude-setup-light.svg"><img alt="claude-setup: My Claude Code setup includes agents, hooks, skills, commands and a project template." src="assets/project-claude-setup-light.svg" width="49%"></picture></a>
-  <a href="https://github.com/Bakhtiyor7/loadline"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-loadline-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-loadline-light.svg"><img alt="loadline: Simulates traffic spikes on a cloud architecture to find bottlenecks and compare the cost of fixes." src="assets/project-loadline-light.svg" width="49%"></picture></a>
+  <a href="https://www.triupcorp.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-motion-o-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-motion-o-light.svg"><img alt="MOTION-O: Website CMS and CRM for clinics. I built its shared messaging inbox, AI translation and RAG reply drafts." src="assets/project-motion-o-light.svg" width="49%"></picture></a>
+  <a href="https://xp.tamsa.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-tamsa-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-tamsa-light.svg"><img alt="TAMSA: Blockchain explorer for transactions and token transfers. I built and ran its backend on AWS." src="assets/project-tamsa-light.svg" width="49%"></picture></a>
 </p>
 
 <p>
-  <a href="https://github.com/Bakhtiyor7/redline-dispatch"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-redline-dispatch-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-redline-dispatch-light.svg"><img alt="redline-dispatch: A live dispatch board for a fictional emergency medical service, built at Supabase Builder Day Seoul." src="assets/project-redline-dispatch-light.svg" width="49%"></picture></a>
   <a href="https://devgarden.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-devgarden-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-devgarden-light.svg"><img alt="DevGarden: A blog platform where developers publish what they&#x27;re learning." src="assets/project-devgarden-light.svg" width="49%"></picture></a>
-</p>
-
-<p>
   <a href="https://matchum.site/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-matchum-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-matchum-light.svg"><img alt="Matchum: An AI writing tool that translates and edits work messages between English and Korean." src="assets/project-matchum-light.svg" width="49%"></picture></a>
-  <a href="https://github.com/Bakhtiyor7/whoisworking"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-whoisworking-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-whoisworking-light.svg"><img alt="whoisworking: Shows in the MacBook notch which coding-agent sessions are working, waiting for you, or done." src="assets/project-whoisworking-light.svg" width="49%"></picture></a>
 </p>
 
 <p><a href="mailto:bakhtiyor.akhatov@outlook.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/contact-light.svg"><img alt="Email bakhtiyor.akhatov@outlook.com" src="assets/contact-light.svg"></picture></a></p>
